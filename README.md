@@ -46,6 +46,8 @@ Here's a few of my projects.
    - AWS Local Zones Analysis https://gist.github.com/badenh/a86b8fba121bea8f3f0330c25dc7b610
 - AWS Controls Catalog
   - AWSCtrlCatLens https://awsctrlcatlens.com/ - automatically-refreshed, machine-generated index over the AWS Control Catalog API with region, service and framework views and analytics.
+- AWS Config
+  - confpackrulebase https://confpackrulebase.com - analytical layer over AWS managed and custom conformance packs for Config
         
 ## 🪄 Artificial Intelligence Standards and Frameworks
 - AIUC-1
