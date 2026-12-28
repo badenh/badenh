@@ -28,6 +28,7 @@ Here's a few of my projects.
     - S17 Baseline IT Security Policy control set in OSCAL https://github.com/badenh/hk-s17-baseline-itsecpol-oscal
   - 🇯🇵 Japan
      - English translation of Japan's Common Standards for Cybersecurity Measures for Government Agencies and Related Agencies (FY2023) (政府機関等のサイバーセキュリティ 対策のための統一基準, 令和5年度版) control set in OSCAL https://github.com/badenh/jp-nco-kijyun-cmgara-fy23-oscal
+     - Government of Japan Cybersecurity Policy for Critical Infrastructure Protection (March 2024 revision, English translation) in OSCAL https://github.com/badenh/jp-cpcip-2024-oscal
   - 🇰🇭 Cambodia
      - National Bank of Cambodia (NBC)'s Technology & Cyber Risk Management Guidelines (both 2019 and 2026 versions) in OSCAL https://github.com/badenh/kh-nbc-trmg-oscal
     
