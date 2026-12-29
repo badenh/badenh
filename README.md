@@ -31,6 +31,8 @@ Here's a few of my projects.
      - Government of Japan Cybersecurity Policy for Critical Infrastructure Protection (March 2024 revision, English translation) in OSCAL https://github.com/badenh/jp-cpcip-2024-oscal
   - 🇰🇭 Cambodia
      - National Bank of Cambodia (NBC)'s Technology & Cyber Risk Management Guidelines (both 2019 and 2026 versions) in OSCAL https://github.com/badenh/kh-nbc-trmg-oscal
+  - United States of America
+    - U.S. Department of Energy / CESER Energy Sector Cloud Cybersecurity Profile (December 2026 revision) in OSCAL https://github.com/badenh/esccp2oscal 
     
 ## ☁️ AWS 
 - Landing Zone Accelerator (LZA)
