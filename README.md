@@ -53,7 +53,8 @@ Here's a few of my projects.
 - AWS Controls Catalog
   - AWSCtrlCatLens https://awsctrlcatlens.com/ - automatically-refreshed, machine-generated index over the AWS Control Catalog API with region, service and framework views and analytics.
 - AWS Config
-  - CPRB: ConfPackRuleBase https://confpackrulebase.com - analytical layer over AWS managed and custom conformance packs for Config
+  - CPRB: ConfPackRuleBase https://confpackrulebase.com - analytical layer over AWS managed and custom Conformance Packs for AWS Config
+  - `regsvcvalconfpack` https://github.com/badenh/regsvcvalconfpack - region-service roadtesting tool for AWS Config managed Conformance Packs
         
 ## 🪄 Artificial Intelligence Standards and Frameworks
 - AIUC-1
